@@ -1061,10 +1061,29 @@ h3,
 }
 
 /* === АДАПТИВ ПОД ВСЕ УСТРОЙСТВА (ПЛАНШЕТЫ И ТЕЛЕФОНЫ) === */
+/* Идеальный зазор между сайдбарами и центром на ноутбуках с масштабом 125% */
+@media (min-width: 1361px) and (max-width: 1750px) {
+    .container {
+        max-width: 980px;
+    }
+
+    .side-panel {
+        width: 210px;
+    }
+
+    .side-panel--left {
+        left: 14px;
+    }
+
+    .side-panel--right {
+        right: 14px;
+    }
+}
+
 @media (max-width: 1360px) {
-  .side-panel {
-    display: none;
-  }
+    .side-panel {
+        display: none;
+    }
 }
 
 
