@@ -375,7 +375,7 @@ h3,
     /* Чёткий отступ от шапки, чтобы не прилипали */
     bottom: 20px;
     /* Тянутся до самого низа экрана */
-    width: 265px;
+    width: 215px;
     z-index: 40;
     display: flex;
     flex-direction: column;
@@ -384,11 +384,11 @@ h3,
 }
 
 .side-panel--left {
-    left: 24px;
+    left: 12px;
 }
 
 .side-panel--right {
-    right: 24px;
+    right: 12px;
 }
 
 .side-card {
@@ -1061,11 +1061,12 @@ h3,
 }
 
 /* === АДАПТИВ ПОД ВСЕ УСТРОЙСТВА (ПЛАНШЕТЫ И ТЕЛЕФОНЫ) === */
-@media (max-width: 1680px) {
-    .side-panel {
-        display: none;
-    }
+@media (max-width: 1360px) {
+  .side-panel {
+    display: none;
+  }
 }
+
 
 /* Планшеты (до 900px) */
 @media (max-width: 900px) {
