@@ -1063,11 +1063,19 @@ h3,
 /* === РЕЗИНОВАЯ ПРОПОРЦИОНАЛЬНОСТЬ ПОД ВСЕ УСТРОЙСТВА (ОТ IPHONE ДО 4K) === */
 
 /* Защита от горизонтального сдвига и дисбаланса при приближении/отдалении пальцами */
-html,
-body {
-    max-width: 100vw !important;
-    overflow-x: hidden !important;
+/* === ПЛАВНЫЙ ЗУМ ПАЛЬЦАМИ БЕЗ ПРЫЖКОВ НА ANDROID (VIVO) И IPHONE === */
+html {
+    width: 100%;
+    touch-action: manipulation;
+    /* Убирает дёрганье и задержки при касании пальцами */
 }
+
+body {
+    width: 100%;
+    overflow-x: clip;
+    /* Обрезает вылеты за край, НО не ломает зум пальцами в Android Chrome */
+}
+
 
 /* 1. Большие и сверхширокие мониторы (Full HD, 2K, 4K на полстены) */
 @media (min-width: 1751px) {
@@ -1121,6 +1129,16 @@ body {
 
 /* 4. Мобильные телефоны и компактные планшеты (iPhone 12/16, Android) */
 @media (max-width: 900px) {
+
+    /* Отключаем дёргающий масштаб фона на телефонах, чтобы при зуме пальцами экран стоял на месте */
+    .live-bg__slide.active {
+        transform: none !important;
+    }
+
+    .reveal {
+        transform: none !important;
+    }
+
     .header {
         position: sticky !important;
         top: 0 !important;
