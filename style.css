@@ -1156,6 +1156,21 @@ body {
         z-index: 999 !important;
     }
 
+    /* Закрашиваем подложку под чёлкой iPhone в тёмный изумруд, чтобы при скролле не было пролётов */
+    html {
+        background-color: #0d2b22 !important;
+    }
+
+    .header::before {
+        content: '';
+        position: absolute;
+        top: -120px;
+        left: 0;
+        right: 0;
+        height: 120px;
+        background: #0d2b22;
+    }
+
 
     .header__bg-art {
         display: none !important;
