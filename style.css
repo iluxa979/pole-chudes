@@ -1064,44 +1064,52 @@ h3,
 
 /* 1. Большие и сверхширокие мониторы (Full HD, 2K, 4K на полстены) */
 @media (min-width: 1751px) {
-  .side-panel {
-    width: clamp(260px, 16.5vw, 390px);
-    top: 185px;
-  }
-  .side-panel--left {
-    left: 2vw;
-  }
-  .side-panel--right {
-    right: 2vw;
-  }
-  .container {
-    /* Центральный блок пропорционально расширяется, всегда оставляя красивый зазор до сайдбаров */
-    max-width: min(1380px, calc(100vw - 2 * clamp(260px, 16.5vw, 390px) - 7vw));
-  }
-  .header__centered {
-    max-width: min(1380px, calc(100vw - 2 * clamp(260px, 16.5vw, 390px) - 7vw)) !important;
-  }
+    .side-panel {
+        width: clamp(260px, 16.5vw, 390px);
+        top: 185px;
+    }
+
+    .side-panel--left {
+        left: 2vw;
+    }
+
+    .side-panel--right {
+        right: 2vw;
+    }
+
+    .container {
+        /* Центральный блок пропорционально расширяется, всегда оставляя красивый зазор до сайдбаров */
+        max-width: min(1380px, calc(100vw - 2 * clamp(260px, 16.5vw, 390px) - 7vw));
+    }
+
+    .header__centered {
+        max-width: min(1380px, calc(100vw - 2 * clamp(260px, 16.5vw, 390px) - 7vw)) !important;
+    }
 }
 
 /* 2. Ноутбуки (в том числе с масштабом Windows 125%) */
 @media (min-width: 1361px) and (max-width: 1750px) {
-  .side-panel {
-    width: 210px;
-  }
-  .side-panel--left {
-    left: 14px;
-  }
-  .side-panel--right {
-    right: 14px;
-  }
-  .container {
-    max-width: calc(100vw - 476px); /* Всегда оставляет зазор ~28px с каждой стороны */
-  }
+    .side-panel {
+        width: 210px;
+    }
+
+    .side-panel--left {
+        left: 14px;
+    }
+
+    .side-panel--right {
+        right: 14px;
+    }
+
+    .container {
+        max-width: calc(100vw - 476px);
+        /* Всегда оставляет зазор ~28px с каждой стороны */
+    }
 }
 
 /* 3. Планшеты и небольшие экраны — прячем боковые панели, чтобы центр дышал свободно */
 @media (max-width: 1360px) {
-  .side-panel {
-    display: none;
-  }
+    .side-panel {
+        display: none;
+    }
 }
